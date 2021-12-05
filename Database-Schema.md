@@ -1,0 +1,48 @@
+# Database Schema
+## ```users```
+
+| column name   | data type     | details  |
+| ------------- |:-------------:| --------:|
+| id      | int| not null, primary key|
+| username | varchar | not null |
+| firstName      | varchar     |   not null    |
+| lastName | varchar    |  not null   |
+| email | varchar | not null, unique |
+| hashedPassword | varchar | not null | 
+| host | boolean | not null |
+| guest | boolean | not null | 
+
+## ```spots```
+| column name   | data type     | details  |
+| ------------- |:-------------:| --------:|
+| id | int | not null, primary key | 
+| hostId | int | not null, references Users.id | 
+| description | varchar | not null |
+| address | address| not null |
+| city| city | not null |
+| state | state | not null |
+| pricePerNight | int | |
+| bedrooms | int | not null |
+| beds| int | not null |
+| bathrooms | int| not null |
+| amenities| varchar |  |
+| rating | int |  |
+
+## ```reviews```
+| column name   | data type     | details  |
+| ------------- |:-------------:| --------:|
+| id | int | not null, primary key | 
+| guestId | int | not null, references Users.id |
+| spotId | int | not null, references Spots.id |
+| bookingId | int | not null, references Bookings.id |
+
+## ```bookings```
+| column name   | data type     | details  |
+| ------------- |:-------------:| --------:|
+| id | int | not null, primary key | 
+| spotId | int | not null, references Spots.id | 
+| hostId | int | not null, references Users.id | 
+| guestId | int | not null, references Users.id |
+| numberOfGuests | int | not null |
+| startDate | datetime | not null |
+| endDate | datetime | not null |
