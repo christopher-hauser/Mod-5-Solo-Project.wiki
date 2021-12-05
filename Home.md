@@ -1,4 +1,4 @@
 Welcome to my AirBnB clone!
 
-#Database Schema
-#READMe
+Table of Contents:
+ - [Database Schema](./database-schema)
