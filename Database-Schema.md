@@ -10,6 +10,7 @@
 | hashedPassword | varchar | not null | 
 | host | boolean | not null |
 | guest | boolean | not null | 
+| profileImg | varchar | not null | 
 
 ## ```spots```
 | column name   | data type     | details  |
