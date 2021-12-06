@@ -39,6 +39,7 @@
 | guestId | int | not null, references Users.id |
 | spotId | int | not null, references Spots.id |
 | bookingId | int | not null, references Bookings.id |
+| userRating | int | not null |
 
 ## ```bookings```
 | column name   | data type     | details  |
@@ -50,3 +51,10 @@
 | numberOfGuests | int | not null |
 | startDate | datetime | not null |
 | endDate | datetime | not null |
+
+## ```images```
+| column name   | data type     | details  |
+| ------------- |:-------------:| --------:|
+| id | int | not null, primary key | 
+| userId | int | not null, references Users.id |
+| spotId | int | not null, references Spots.id |
