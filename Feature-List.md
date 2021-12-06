@@ -19,9 +19,10 @@
 * Logged in users can see all of their reservations on their profile page.
 
 4. Reviews
-* All users can see reviews for spots.
-* Logged in users can write reviews for spots that they have stayed at.
-* Logged in users can update and delete reviews that they have written.
+* All users can see reviews for spots. (READ)
+* Logged in users can write reviews for spots that they have stayed at. (CREATE)
+* Logged in users can update reviews that they have written. 
+* Logged in users can delete reviews that they have written. 
 
 5. Search
 * All users can browse for spots using a search bar, which can sort by name or geographically.
