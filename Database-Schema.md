@@ -11,7 +11,6 @@
 | email | varchar | not null, unique |
 | hashedPassword | varchar | not null | 
 | host | boolean | not null |
-| guest | boolean | not null | 
 | profileImg | varchar | not null | 
 
 ## ```spots```
@@ -44,7 +43,6 @@
 | ------------- |:-------------:| --------:|
 | id | int | not null, primary key | 
 | spotId | int | not null, references Spots.id | 
-| hostId | int | not null, references Spots.hostId | 
 | guestId | int | not null, references Users.id (from currently logged in user) |
 | numberOfGuests | int | not null |
 | startDate | datetime | not null |
