@@ -1,5 +1,7 @@
 ## ```users```
 
+![DB Schema Diagram](C:\Users\chaus\OneDrive\Desktop\Airbnb-Clone-DB-Schema)
+
 | column name   | data type     | details  |
 | ------------- |:-------------:| --------:|
 | id      | int| not null, primary key|
