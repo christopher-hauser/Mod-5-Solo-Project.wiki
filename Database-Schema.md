@@ -29,8 +29,6 @@
 | bathrooms | int| not null |
 | amenities| varchar |  |
 | rating | int |  |
-| coverImg | varchar | |
-| otherImages | varchar | |
 
 ## ```reviews```
 | column name   | data type     | details  |
