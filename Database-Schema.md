@@ -1,6 +1,6 @@
+[[https://github.com/christopher-hauser/Mod-5-Solo-Project/Airbnb-Clone-DB-Schema.JPG]]
+
 ## ```users```
-
-
 
 | column name   | data type     | details  |
 | ------------- |:-------------:| --------:|
