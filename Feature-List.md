@@ -9,7 +9,7 @@
 
 2. Spots
 * All users can browse available spots. (READ)
-* All users can set up and host a new spot. (CREATE)
+* Logged in users can set up and host a new spot. (CREATE)
 * Logged in hosts can update the information for their spots. (UPDATE)
 * Logged in hosts can delete their spots. (DELETE)
 
