@@ -7,15 +7,21 @@
 * Logged out users are directed to a log in page.
 * Logged in users are able to view their profile page with information on their spots and reservations.
 
-2. Spots (CRUD)
+2. Spots
 * All users can browse available spots. (CREATE)
 * All users can set up and host a new spot. (READ)
 * Logged in hosts can update the information for their spots. (UPDATE)
 * Logged in hosts can delete their spots. (DELETE)
 
-3. Reservations
+3. Bookings
 * Logged in users can make reservations at spots. (CREATE)
 * Logged in users can cancel, but not update, their reservations. (DELETE)
 * Logged in users can see all of their reservations on their profile page.
 
+4. Reviews
+* All users can see reviews for spots.
+* Logged in users can write reviews for spots that they have stayed at.
+* Logged in users can update and delete reviews that they have written.
 
+5. Search
+* All users can browse for spots using a search bar, which can sort by name or geographically.
