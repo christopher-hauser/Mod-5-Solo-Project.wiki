@@ -46,8 +46,8 @@
 | ------------- |:-------------:| --------:|
 | id | int | not null, primary key | 
 | spotId | int | not null, references Spots.id | 
-| hostId | int | not null, references Users.id | 
-| guestId | int | not null, references Users.id |
+| hostId | int | not null, references Spots.hostId | 
+| guestId | int | not null, references Users.id (from currently logged in user) |
 | numberOfGuests | int | not null |
 | startDate | datetime | not null |
 | endDate | datetime | not null |
