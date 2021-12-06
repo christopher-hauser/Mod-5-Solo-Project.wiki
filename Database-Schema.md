@@ -1,4 +1,4 @@
-[[https://github.com/christopher-hauser/Mod-5-Solo-Project/blob/main/Airbnb-Clone-DB-Schema.JPG]]
+
 
 ## ```users```
 
